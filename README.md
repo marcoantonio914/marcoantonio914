@@ -5,6 +5,7 @@ Preparando-se para o mercado de tecnologia**
 ---
 ##
 Sobre mim
+- Técnico em Eletrônica pela ETEC Prof. Horácio Augusto da Silveira
 - Atualmente cursando **Técnico em Desenvolvimento de Sistemas**
 - Sempre aprendendo novas tecnologias e boas práticas de programação
 - Interesse especial em **projetos web** e **sistemas embarcados utilizando ESP32**
