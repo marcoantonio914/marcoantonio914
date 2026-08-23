@@ -1,7 +1,6 @@
 #
-Olá, eu sou Marco Antonio
-**Estudante de Desenvolvimento de Sistemas | Focado em Python, HTML e CSS | ESP32 e Arduino
-Preparando-se para o mercado de tecnologia**
+Olá, eu sou o Marco Antonio, estudante de Desenvolvimento de Sistemas | Focado em Python, HTML e CSS | ESP32 e Arduino<br>
+Preparando-se para o mercado de tecnologia
 ---
 ##
 Sobre mim
